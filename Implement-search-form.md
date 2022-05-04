@@ -18,7 +18,7 @@ Refference this page https://dev-yakuza.posstree.com/jekyll/search-bar/
   - `search.js` can fetch English JSON file from English page.
 
 Probably, current theme presupposes multi language plugin `jekyll-multiple-languages-plugin`.  
-It is best to respond `jekyll-multiple-languages-plugin` in the future.
+It seems best to respond `jekyll-multiple-languages-plugin` in the future.
 
 Ref. [Setting up a Proper Multilingual Site with GitHub Pages and Jekyll – KlaasNotFound – Ramblings about software, design and music.](https://www.klaasnotfound.com/2017/02/16/proper-multilingual-site-with-github-pages-and-jekyll/)
 
