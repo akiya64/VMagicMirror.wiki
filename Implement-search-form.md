@@ -22,6 +22,10 @@ It seems best to respond `jekyll-multiple-languages-plugin` in the future.
 
 Ref. [Setting up a Proper Multilingual Site with GitHub Pages and Jekyll – KlaasNotFound – Ramblings about software, design and music.](https://www.klaasnotfound.com/2017/02/16/proper-multilingual-site-with-github-pages-and-jekyll/)
 
+## Style: form and result list 
+Using component from [Materialize](https://materializecss.com/) that based current theme.  
+And add some custom SCSS files.
+
 ## Like API
 URL is `/api/en/search-source.json`, but load static json.  
 
