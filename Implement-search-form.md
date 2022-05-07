@@ -1,7 +1,7 @@
 ## Outline of page search
 
 1. Let jekyll to generate JSON for each languages as a part of GitHub pages.
-1. This JSON has url, title, and content strip html tag for each pages.
+1. This JSON has url, title, and content strip html tag of all page.
 1. `search.js` search JSON by keyword from input, and show hitted pages list.  
 1. In English page, search result has only english page by keep the JSON separate for each language. 
 
