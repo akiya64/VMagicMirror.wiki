@@ -13,6 +13,7 @@ v4.2.2 以降、Ruby 3.x 系のイメージがベースとなり、Ruby本体（
 Webrick Gem を足せば、`bundle exec jekyll serve` で動く。
 
 ### 構成
+
 * ジェネレータ : [Jekyll](http://jekyllrb-ja.github.io/)
   * テンプレート言語 : [Liquid template language](https://shopify.github.io/liquid/)
 * CSS FW： [Materialize](https://materializecss.com/)
