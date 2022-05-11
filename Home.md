@@ -3,10 +3,11 @@
 ### ローカル実行環境
 
 #### Docker
-2022年5月1日現在  
-Docker `jekyll/jekyll` イメージは ver 4.2.0 を使うといけるかも。
+2022年5月10日現在  
+Docker `jekyll/jekyll` イメージは ver 4.2.0 なら、一応うごく。ファイル監視＆自動ビルドは効かない。
 
-v4.2.2 以降、Ruby 3.x 系のイメージがベースとなり、Ruby本体（開発キット？）に Webrick が同梱されなくなった仕様変更に追随できていない。
+v4.2.2 以降、Ruby 3.x 系のイメージがベースとなり、Ruby本体（開発キット？）に Webrick が同梱されなくなった。  
+Issue が立っているが未解決のままみたい。 https://github.com/envygeeks/jekyll-docker/issues
 
 #### ネイティブの Ruby 環境を使う
 
