@@ -16,7 +16,7 @@ Refference this page https://dev-yakuza.posstree.com/jekyll/search-bar/
   - Set `ja` as default in html lang property by `_config.yml`
   - Set `lang: en` in english md file front matter, so English page locale is en.
     - All page was `<html lang="en">`
-  - `search.js` can fetch English JSON file from English page.
+  - `search.js` fetch English JSON file from English page.
 
 Probably, current theme presupposes multi language plugin `jekyll-multiple-languages-plugin`.  
 It seems best to respond `jekyll-multiple-languages-plugin` in the future.
@@ -34,18 +34,21 @@ search-source.json
 ```
 [
   { 
-    url: "http://localhost:4000/en/changelog",
+    url: "/en/changelog",
     title: "Change Log",
-    content: "JapaneseChange Log  v2.0 ... Publish on BOOTH  "
+    content: "Change Log  v2.0 ... Publish on BOOTH  "
   },
   { 
-    url: "http://localhost:4000/en/contact"
+    url: "/en/contact"
     title: "Contact"
-    content: "JapaneseContactWelcome f ... edback for VMagicMirror"
+    content: "ContactWelcome f ... edback for VMagicMirror"
   }
  ...
 ]
 ```
+### Wontfix
+Content under `/tips` is md file raw text, not covert html and strip html tags.  
+I can't solve it, I have no idea what the cause is.  
 
 ## Other improvement
 - Gathering one css file.
@@ -55,16 +58,15 @@ search-source.json
 - Fix logo image and booth banner overflow at mobile view.
 
 ## Local Eviroment
-Add makeshift `docker-compose.yml`, only build and show web site on local.  
+Add makeshift `docker-compose.yml`.
 
-1. Setup [Docker](https://www.docker.com/).
-3. Move dir to `/VMagicMirror/docs`.
-2. `docker-compose up -d`.
-3. Access `http://localhost/`
-4. Rebuild page is `docker exec local_jekyll jekyll build`
-5. Reload `http://localhost/`, it is not autoreload.
-6. Stop docker containers, exec `docker-compose down` or `docker-compose stop`.
+1. Setup [Docker Desktop](https://www.docker.com/).
+1. Running Docker.
+1. Move dir to `/VMagicMirror/docs`.
+1. `docker-compose up -d`.
+1. Access `http://localhost:4000/VMagicMirror`.
+1. Stop docker containers, exec `docker-compose stop`.
 
-jekyll/jekyll:pages image can not exec `jekyll serve` by webrick error.
-
-## If you want to remove search form
+On Windows, file change detection and auto rebuild does not work.  
+Need to exec `docker compose stop` and `docker compose up -d`, change source file each time.  
+It seems jekyll core or jekyll docker image bug.  
