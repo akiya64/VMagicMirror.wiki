@@ -2,7 +2,7 @@
 
 1. Let jekyll to generate JSON for each languages as a part of GitHub pages.
 1. This JSON has url, title, and content strip html tag of all page.
-1. `search.js` search JSON by keyword from input, and show hitted pages list.  
+1. `search.js` search in JSON by keyword from input, and show hitted pages list.  
 1. In English page, search result has only english page by keep the JSON separate for each language. 
 
 Refference this page https://dev-yakuza.posstree.com/jekyll/search-bar/
@@ -14,7 +14,7 @@ Refference this page https://dev-yakuza.posstree.com/jekyll/search-bar/
   - Moved md files from pages to langs dir.
 - For switching language
   - Set `ja` as default in html lang property by `_config.yml`
-  - Set `lang: en` in english md file front matter, so English page locale is en.
+  - Set `lang: en` in english md files front matter, so English page locale is en.
     - All page was `<html lang="en">`
   - `search.js` fetch English JSON file from English page.
 
@@ -28,7 +28,7 @@ Using component from [Materialize](https://materializecss.com/) that based curre
 And add some custom SCSS files.
 
 ## Like API
-URL is `/api/en/search-source.json`, but load static json.  
+URL is `/api/en/search-source.json`, but load static json not REST API.  
 
 search-source.json 
 ```
@@ -46,9 +46,6 @@ search-source.json
  ...
 ]
 ```
-### Wontfix
-Content under `/tips` is md file raw text, not covert html and strip html tags.  
-I can't solve it, I have no idea what the cause is.  
 
 ## Other improvement
 - Gathering one css file.
@@ -56,6 +53,12 @@ I can't solve it, I have no idea what the cause is.
 - Add favicon.
 - Fix twitter card meta tag position.
 - Fix logo image and booth banner overflow at mobile view.
+
+### Wontfix
+1. JSON content under `/tips` is md file raw text, not covert html and strip html tags.  
+1. `_japanese/docs.md` needs link with `relative_url` pipe like `{{ /docs/ |  }}`.
+
+I can't solve these two problem, I have no idea what the cause is.  
 
 ## Local Eviroment
 Add makeshift `docker-compose.yml`.
