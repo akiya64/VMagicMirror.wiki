@@ -27,6 +27,8 @@ Ref. [Setting up a Proper Multilingual Site with GitHub Pages and Jekyll – Kla
 Using component from [Materialize](https://materializecss.com/) that based current theme.  
 And add some custom SCSS files.
 
+Substitute content editable property for input tag for search form, because can not cancel Materialize effect for focus input tag.  
+
 ## Like API
 URL is `/api/en/search-source.json`, but load static json not REST API.  
 
@@ -56,9 +58,9 @@ search-source.json
 
 ### Wontfix
 1. JSON content under `/tips` is md file raw text, not covert html and strip html tags.  
-1. `_japanese/docs.md` needs link with `relative_url` pipe like `{{ /docs/ |  }}`.
+1. At local, links written in `_japanese/docs.md` is converted `VMagicMirror/docs/docs/window` however correct link is `VMagicMirror/docs/window`.
 
-I can't solve these two problem, I have no idea what the cause is.  
+I can't solve these problem, I have no idea what the cause is.  
 
 ## Local Eviroment
 Add makeshift `docker-compose.yml`.
