@@ -57,9 +57,9 @@ search-source.json
 - Fix logo image and booth banner overflow at mobile view.
 
 ### Wontfix
-1. JSON content under `/tips` is md file raw text, not covert html and strip html tags.  
+1. JSON content under `/tips/` is md file raw text, not covert html and strip html tags.  
 
-I can't solve these problem, I have no idea what the cause is.  
+I can't solve this problem, I have no idea what the cause is.  
 
 ## Local Eviroment
 Add makeshift `docker-compose.yml`.
