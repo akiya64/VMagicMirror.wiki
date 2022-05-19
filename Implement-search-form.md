@@ -58,7 +58,6 @@ search-source.json
 
 ### Wontfix
 1. JSON content under `/tips` is md file raw text, not covert html and strip html tags.  
-1. At local, links written in `_japanese/docs.md` is converted `VMagicMirror/docs/docs/window` however correct link is `VMagicMirror/docs/window`.
 
 I can't solve these problem, I have no idea what the cause is.  
 
